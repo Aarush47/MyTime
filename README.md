@@ -1,109 +1,59 @@
-# MyClock - Android Clock App
+<div align="center">
 
-A feature-rich Android clock application built with Kotlin that includes multiple time-tracking features in a sleek, fullscreen landscape interface.
+# MyClock
 
-## 📱 Download APK
+**A full-screen landscape clock for Android with a flip display, stopwatch, timer, alarms and calendar.**
 
-**[⬇️ Download MyClock.apk](https://github.com/Aarush47/MyTime/raw/main/MyClock.apk)** (6.6 MB)
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+<img src="https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white" alt="Android" />
 
-Click the link above to download and install the app directly on your Android device.
+[Download APK](https://github.com/Aarush47/MyTime/raw/main/MyClock.apk) · [Features](#features) · [Build from source](#build-from-source)
+
+</div>
+
+---
 
 ## Features
 
-### 🕐 Clock
-- Real-time flip-style digital clock display
-- Syncs with device time automatically
-- Shows hours, minutes, and seconds with AM/PM indicator
+| Tab | What it does |
+|---|---|
+| **Clock** | Flip-style digits with seconds and AM/PM |
+| **Stopwatch** | Custom-drawn analog dial with lap records alongside |
+| **Timer** | Countdown timer |
+| **Alarm** | Multiple labelled alarms with repeat days, sound and vibration |
+| **Calendar** | Month view with today highlighted |
 
-### ⏱️ Stopwatch
-- Analog stopwatch display with 60-tick precision
-- Lap time tracking with detailed records
-- Clean horizontal layout:
-  - Left side: Analog stopwatch with control buttons
-  - Right side: Lap records with lap time and total time
-- Visual design with orange animated hand
-- Start/Stop and Lap functionality
+## Install
 
-### ⏰ Alarm
-- Set multiple alarms with custom labels
-- Repeat alarms with day selection (weekdays/specific days)
-- Alarm notifications with sound and vibration
-- Haptic feedback on interactions
-- Delete confirmation dialogs
-- Toggle alarms on/off easily
+1. Download [MyClock.apk](https://github.com/Aarush47/MyTime/raw/main/MyClock.apk) on your Android device (7.0 or later).
+2. Allow installs from unknown sources if Android asks.
+3. Open the file, and grant the notification and alarm permissions so alarms can ring.
 
-### 📅 Calendar
-- Monthly calendar view
-- Highlights current day
-- Navigate between months
+## Build from source
 
-## Technical Details
-
-### Built With
-- **Language**: Kotlin
-- **Min SDK**: 24 (Android 7.0)
-- **Target SDK**: 34 (Android 14)
-- **Build System**: Gradle with Kotlin DSL
-
-### Key Features
-- Fullscreen landscape mode for immersive experience
-- Custom Canvas drawing for analog stopwatch
-- AlarmManager integration for precise alarm triggering
-- Notification system with custom channels
-- Haptic feedback throughout the app
-- Material Design components
-- Fragment-based architecture with ViewPager2
-
-### Permissions
-- `VIBRATE` - For haptic feedback and alarm vibration
-- `POST_NOTIFICATIONS` - For alarm notifications
-- `SCHEDULE_EXACT_ALARM` - For precise alarm scheduling
-- `WAKE_LOCK` - To wake device for alarms
-- `FOREGROUND_SERVICE` - For timer service
-
-## Installation
-
-### Option 1: Direct APK Install (Recommended)
-1. Download **[MyClock.apk](https://github.com/Aarush47/MyTime/raw/main/MyClock.apk)** on your Android device
-2. Enable "Install from Unknown Sources" in your device settings
-3. Open the downloaded APK file
-4. Follow the installation prompts
-5. Grant necessary permissions when prompted
-
-### Option 2: Build from Source
-1. Clone the repository:
 ```bash
 git clone https://github.com/Aarush47/MyTime.git
 cd MyTime
-```
-
-2. Open the project in Android Studio
-
-3. Build and run:
-```bash
-./gradlew assembleDebug
 ./gradlew installDebug
 ```
 
-## APK Location
+## Under the hood
 
-Pre-built APK is available in two locations:
-- **Root directory**: `MyClock.apk` (easy access)
-- **Build output**: `app/build/outputs/apk/debug/app-debug.apk`
+- Fragments with ViewPager2 for the tabs
+- Canvas drawing for the analog stopwatch
+- AlarmManager and broadcast receivers for exact alarms
+- Min SDK 24, target SDK 36
 
-## App Interface
-
-The app features a **horizontal landscape layout** optimized for immersive viewing:
-- Fullscreen display with swipe-to-reveal system bars
-- Dark theme throughout for comfortable viewing
-- Split-screen stopwatch design (stopwatch on left, lap records on right)
-- Intuitive navigation with bottom tabs
-- Clean, modern Material Design UI
+The `lib/` folder holds a separate Flutter version inspired by iPhone StandBy. See [HOW_TO_RUN.md](HOW_TO_RUN.md).
 
 ## License
 
-This project is available for personal and educational use.
+Available for personal and educational use.
 
-## Author
+---
 
-Built with ❤️ using Android Studio and Kotlin
+<div align="center">
+
+Built by [Aarush Yadav](https://github.com/Aarush47) · [Portfolio](https://aaarushyadav.me)
+
+</div>
